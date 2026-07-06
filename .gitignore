@@ -1,0 +1,7 @@
+notes.txt
+.tsbuildinfo
+node_modules
+dist/
+.env
+
+src/generated/prisma
